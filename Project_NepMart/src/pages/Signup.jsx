@@ -18,7 +18,7 @@ function Signup(){
     const validate = ()=>{
         const signupErrors = {};
         if(!form.name.trim()){
-            signupErrors.name="Name field required";
+            signupErrors.name="Name is required";
         }
         if(!form.email.trim()){
             signupErrors.email="Email field required";
@@ -33,7 +33,7 @@ function Signup(){
         if(!form.confirmPassword.trim()){
             signupErrors.confirmPassword = "Confirm password field required";
         }else if(form.password!==form.confirmPassword){
-            signupErrors.confirmPassword = "Password do not match";
+            signupErrors.confirmPassword = "Passwords do not match";
         }
         return signupErrors;
     }
@@ -50,7 +50,7 @@ function Signup(){
     }
     return(
         <div className="min-h-[80vh] bg-gray-100 px-4 flex items-center justify-center">
-            <form onSubmit={handleSubmit} noValidate className="bg-white rounded shadow p-6 w-full max-w-sm space-y-4">
+            <form onSubmit={handleSubmit} noValidate className="bg-white rounded-lg shadow p-6 w-full max-w-sm space-y-4">
                 <h1 className="text-2xl font-bold text-center">Sign Up</h1>
                 <div>
                     <label htmlFor="name" className="block mb-1 font-medium">Name:</label>
